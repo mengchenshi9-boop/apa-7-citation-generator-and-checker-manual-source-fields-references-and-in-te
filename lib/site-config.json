@@ -6,571 +6,314 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Free APA 7 Citation Generator and Checker",
-    "description": "Use the free APA 7 citation generator and checker to find missing references, generate entries from source details and compare your last two checks.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Citation checker",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "4f2fd0bc50c5d3da8b5b07c0a5467bb5988df76f3bfb1dc92aeef60f92083b4b",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:d2c16fe0fba5208b18f13a2616349bf9dfa7199eba477ae848df1aa25828da93",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "APA 7 Citation Checker Pricing | Draft Tracking",
-    "description": "Compare free checks, a short pass and recurring plans for following citation issues across drafts on this device.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "3fb4e0878ea864a8f42f1dacaa8609b7fb430af30e429fa6623165e0f083a507",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:2ab39bb09719c53147a3a492b06cf7a770880ba4df45e41651a48aa824a2427f",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/refunds/",
-    "contentKey": "refunds",
-    "title": "Cancellation and Refunds | Draft Tracking",
-    "description": "Stop a subscription renewal or request a refund for undelivered draft tracking access.",
-    "index": false,
-    "canonical": "/refunds/",
-    "navLabel": "Cancellation and refunds",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refunds/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "3ba7ebdd94d278eb9d0be4757047e1ef9f27721d6ae48c55740365dff71a8913",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:d8d5882af615edd424fea025cf73d65597b169d6764e16da148d3a9f3e68fa13",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact | Citation Checks and Billing",
-    "description": "Report a citation mismatch or ask about a purchase, privacy or account deletion.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact | Citation Checks and Billing",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "63cedf69745633007e47a01875bb2b19c2742913db418c2e74a85851c584ea35",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:0a8fb2f18b1f2d2c402b0d49ec3f1b1c6555ab36d5e6e97966e20381167582bf",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy | Drafts and Account Data",
-    "description": "Where citation checks run, how long saved revisions last and how to request access or deletion.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy Policy | Drafts and Account Data",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "9d68ef1d589fac97a74f31f5278be54b73f95be6c37a42facc4e413d871c29ab",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:d3dfa3478d18acd58765aaababe28fa29f02db73e406392c8c4f10333defde96",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Service | Citation Checking and Draft History",
-    "description": "Rules for checking permitted material, reviewing results and using paid draft history.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms of Service | Citation Checking and Draft History",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "210cc7a485f38a318d63655692dc8ae3fcbe04e343592abe3061ded98bb88e03",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:03ec707ec1431be7b1fffcac6e1558dbb2af8204d73566f67458c8475368af64",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookies and Site Data for Citation Checks",
-    "description": "Find cookies in your browser, save citation edits before clearing site data and ask about an unfamiliar entry without sharing its contents.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookies and Site Data for Citation Checks",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "744263f1abb7aa7129d70c78573246016da97df4240c75cfbc92091706329c23",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:9a3592123933393fbe3259617a4bbd0861c7bc5377c165d3d9f7407da9755357",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Request a Refund for a Citation Recheck Plan",
-    "description": "How to identify a charge and explain a problem with a saved recheck without sending your paper or card details.",
-    "index": false,
-    "canonical": "/refund/",
-    "navLabel": "Request a Refund for a Citation Recheck Plan",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ab83553c7e69c0b1a6ef9864d9112c67bcf4cfeb7981628350a97fa0959c0658",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:3d1de8f70108ccfdcb84d77a94d1f1c9fdd13c8f3a8e2d2afef1a820b0c5dbea",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Free APA 7 Citation Generator and Checker",
+      "description": "Use the free APA 7 citation generator and checker to find missing references, generate entries from source details and compare your last two checks.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Citation checker",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "4f2fd0bc50c5d3da8b5b07c0a5467bb5988df76f3bfb1dc92aeef60f92083b4b",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:d2c16fe0fba5208b18f13a2616349bf9dfa7199eba477ae848df1aa25828da93",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "APA 7 Citation Checker Pricing | Draft Tracking",
+      "description": "Compare free checks, a short pass and recurring plans for following citation issues across drafts on this device.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "3fb4e0878ea864a8f42f1dacaa8609b7fb430af30e429fa6623165e0f083a507",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:2ab39bb09719c53147a3a492b06cf7a770880ba4df45e41651a48aa824a2427f",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/refunds/",
+      "contentKey": "refunds",
+      "title": "Cancellation and Refunds | Draft Tracking",
+      "description": "Stop a subscription renewal or request a refund for undelivered draft tracking access.",
+      "index": false,
+      "canonical": "/refunds/",
+      "navLabel": "Cancellation and refunds",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refunds/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "3ba7ebdd94d278eb9d0be4757047e1ef9f27721d6ae48c55740365dff71a8913",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:d8d5882af615edd424fea025cf73d65597b169d6764e16da148d3a9f3e68fa13",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact | Citation Checks and Billing",
+      "description": "Report a citation mismatch or ask about a purchase, privacy or account deletion.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact | Citation Checks and Billing",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "63cedf69745633007e47a01875bb2b19c2742913db418c2e74a85851c584ea35",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:0a8fb2f18b1f2d2c402b0d49ec3f1b1c6555ab36d5e6e97966e20381167582bf",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy | Drafts and Account Data",
+      "description": "Where citation checks run, how long saved revisions last and how to request access or deletion.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy Policy | Drafts and Account Data",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "9d68ef1d589fac97a74f31f5278be54b73f95be6c37a42facc4e413d871c29ab",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:d3dfa3478d18acd58765aaababe28fa29f02db73e406392c8c4f10333defde96",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service | Citation Checking and Draft History",
+      "description": "Rules for checking permitted material, reviewing results and using paid draft history.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms of Service | Citation Checking and Draft History",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "210cc7a485f38a318d63655692dc8ae3fcbe04e343592abe3061ded98bb88e03",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:03ec707ec1431be7b1fffcac6e1558dbb2af8204d73566f67458c8475368af64",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookies and Site Data for Citation Checks",
+      "description": "Find cookies in your browser, save citation edits before clearing site data and ask about an unfamiliar entry without sharing its contents.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies and Site Data for Citation Checks",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "744263f1abb7aa7129d70c78573246016da97df4240c75cfbc92091706329c23",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:9a3592123933393fbe3259617a4bbd0861c7bc5377c165d3d9f7407da9755357",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Request a Refund for a Citation Recheck Plan",
+      "description": "How to identify a charge and explain a problem with a saved recheck without sending your paper or card details.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Request a Refund for a Citation Recheck Plan",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ab83553c7e69c0b1a6ef9864d9112c67bcf4cfeb7981628350a97fa0959c0658",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:3d1de8f70108ccfdcb84d77a94d1f1c9fdd13c8f3a8e2d2afef1a820b0c5dbea",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    }
+  ],
   "nav": [
-  {
-    "label": "Citation checker",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Citation checker",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#e5edf3",
-  "surface": "#ffffff",
-  "text": "#102a40",
-  "accent": "#124a72",
-  "font": "Public Sans, Arial, sans-serif"
-},
-  "visual": {
-  "navigationModel": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "sectionSequence": [],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [],
-  "typeScale": 1.28,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 72,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#e5edf3",
     "surface": "#ffffff",
     "text": "#102a40",
     "accent": "#124a72",
-    "secondary": "#ffda54",
-    "gradient": {
-      "angle": 150,
-      "from": "#ccd9e4",
-      "to": "#a6bccc"
+    "font": "Public Sans, Arial, sans-serif"
+  },
+  "visual": {
+    "navigationModel": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [],
+    "typeScale": 1.28,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#e5edf3",
+      "surface": "#ffffff",
+      "text": "#102a40",
+      "accent": "#124a72",
+      "secondary": "#ffda54",
+      "gradient": {
+        "angle": 150,
+        "from": "#ccd9e4",
+        "to": "#a6bccc"
+      },
+      "font": "Public Sans, Arial, sans-serif",
+      "headingFont": "Literata, Georgia, serif"
     },
-    "font": "Public Sans, Arial, sans-serif",
-    "headingFont": "Literata, Georgia, serif"
-  },
-  "variantDefaults": {
-    "primary": "",
-    "secondary": "",
-    "notready": "",
-    "input": "",
-    "select": "",
-    "slider": "",
-    "uploadArea": "",
-    "actions": "",
-    "tool": "",
-    "dropzone": ""
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1,
-      "section": 1
+    "variantDefaults": {
+      "primary": "",
+      "secondary": "",
+      "notready": "",
+      "input": "",
+      "select": "",
+      "slider": "",
+      "uploadArea": "",
+      "actions": "",
+      "tool": "",
+      "dropzone": ""
     },
-    "textureOpacity": 0
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1,
+        "section": 1
+      },
+      "textureOpacity": 0
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "One missing book",
+      "lede": "Try this fictional example to see how a correction changes the result without editing your own paper."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "One missing book",
-    "lede": "Try this fictional example to see how a correction changes the result without editing your own paper."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
   "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
-      },
-      {
-        "type": "hero"
-      },
-      {
-        "type": "tool",
-        "variant": "共点括号，双稿对读，结果接真实摘句",
-        "source": "tool",
-        "capability": "draft-pairs"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "timeline",
-            "source": "example",
-            "span": 8
-          },
-          {
-            "type": "aside",
-            "span": 4,
-            "children": [
-              {
-                "type": "media",
-                "source": "example"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "stack",
-        "children": [
-          {
-            "type": "prose",
-            "source": "method"
-          },
-          {
-            "type": "prose",
-            "source": "limits"
-          },
-          {
-            "type": "actions",
-            "source": "recheck"
-          }
-        ]
-      },
-      {
-        "type": "footer"
-      }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "cards",
-          "source": "plans"
-        },
-        {
-          "type": "table",
-          "source": "comparison",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "faq",
-          "source": "faq"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "actions",
-          "variant": "联系表单与发送状态"
-        },
-        {
-          "type": "prose",
-          "source": "results"
-        },
-        {
-          "type": "prose",
-          "source": "account"
-        },
-        {
-          "type": "prose",
-          "source": "scope"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "saved"
-        },
-        {
-          "type": "prose",
-          "source": "records"
-        },
-        {
-          "type": "prose",
-          "source": "rights"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "use"
-        },
-        {
-          "type": "prose",
-          "source": "responsibility"
-        },
-        {
-          "type": "prose",
-          "source": "liability"
-        },
-        {
-          "type": "prose",
-          "source": "termination"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "purchase"
-        },
-        {
-          "type": "prose",
-          "source": "recheck"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refunds/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "cancel"
-        },
-        {
-          "type": "prose",
-          "source": "order"
-        },
-        {
-          "type": "prose",
-          "source": "help"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "manage-data"
-        },
-        {
-          "type": "prose",
-          "source": "cookie-questions"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
     "root": {
       "type": "shell",
       "children": [
@@ -628,372 +371,649 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "cards",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "联系表单与发送状态"
+          },
+          {
+            "type": "prose",
+            "source": "results"
+          },
+          {
+            "type": "prose",
+            "source": "account"
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "saved"
+          },
+          {
+            "type": "prose",
+            "source": "records"
+          },
+          {
+            "type": "prose",
+            "source": "rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "use"
+          },
+          {
+            "type": "prose",
+            "source": "responsibility"
+          },
+          {
+            "type": "prose",
+            "source": "liability"
+          },
+          {
+            "type": "prose",
+            "source": "termination"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "purchase"
+          },
+          {
+            "type": "prose",
+            "source": "recheck"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refunds/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "cancel"
+          },
+          {
+            "type": "prose",
+            "source": "order"
+          },
+          {
+            "type": "prose",
+            "source": "help"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "manage-data"
+          },
+          {
+            "type": "prose",
+            "source": "cookie-questions"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "共点括号，双稿对读，结果接真实摘句",
+            "source": "tool",
+            "capability": "draft-pairs"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "timeline",
+                "source": "example",
+                "span": 8
+              },
+              {
+                "type": "aside",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "media",
+                    "source": "example"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "method"
+              },
+              {
+                "type": "prose",
+                "source": "limits"
+              },
+              {
+                "type": "actions",
+                "source": "recheck"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "draft-pairs",
-    "title": "APA 7 Citation Generator and Checker",
-    "jtbd": "Locally flag unmatched or ambiguous author-year pairs by location in pasted text and references, generate APA 7 entries and parenthetical and narrative citations from manual fields, and compare issues across draft rechecks.",
-    "inputs": [
-      {
-        "id": "body",
-        "kind": "text",
-        "label": "Body text",
-        "multiline": true,
-        "typical": {
+    {
+      "id": "draft-pairs",
+      "title": "APA 7 Citation Generator and Checker",
+      "jtbd": "Locally flag unmatched or ambiguous author-year pairs by location in pasted text and references, generate APA 7 entries and parenthetical and narrative citations from manual fields, and compare issues across draft rechecks.",
+      "inputs": [
+        {
+          "id": "body",
           "kind": "text",
-          "profile": "英文课程论文纯文本约2500词，多段含括号与叙述引文"
-        }
-      },
-      {
-        "id": "refs",
-        "kind": "text",
-        "label": "Reference list",
-        "multiline": true,
-        "typical": {
-          "kind": "text",
-          "profile": "约20条英文书目，每行一条"
-        }
-      },
-      {
-        "id": "source",
-        "kind": "select",
-        "label": "Source type",
-        "options": [
-          {
-            "value": "journal",
-            "label": "Journal article"
-          },
-          {
-            "value": "book",
-            "label": "Book"
-          },
-          {
-            "value": "web",
-            "label": "Webpage"
+          "label": "Body text",
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "英文课程论文纯文本约2500词，多段含括号与叙述引文"
           }
-        ]
-      },
-      {
-        "id": "authors",
-        "kind": "text",
-        "label": "Authors (surname, initials or group name)",
-        "multiline": true,
-        "typical": {
+        },
+        {
+          "id": "refs",
           "kind": "text",
-          "profile": "一至三位作者，每行一位"
+          "label": "Reference list",
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "约20条英文书目，每行一条"
+          }
+        },
+        {
+          "id": "source",
+          "kind": "select",
+          "label": "Source type",
+          "options": [
+            {
+              "value": "journal",
+              "label": "Journal article"
+            },
+            {
+              "value": "book",
+              "label": "Book"
+            },
+            {
+              "value": "web",
+              "label": "Webpage"
+            }
+          ]
+        },
+        {
+          "id": "authors",
+          "kind": "text",
+          "label": "Authors (surname, initials or group name)",
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "一至三位作者，每行一位"
+          }
+        },
+        {
+          "id": "date",
+          "kind": "text",
+          "label": "Publication date"
+        },
+        {
+          "id": "title",
+          "kind": "text",
+          "label": "Title"
+        },
+        {
+          "id": "publisher",
+          "kind": "text",
+          "label": "Publisher"
+        },
+        {
+          "id": "edition",
+          "kind": "text",
+          "label": "Edition"
+        },
+        {
+          "id": "journal",
+          "kind": "text",
+          "label": "Journal title"
+        },
+        {
+          "id": "volume",
+          "kind": "text",
+          "label": "Volume"
+        },
+        {
+          "id": "issue",
+          "kind": "text",
+          "label": "Issue"
+        },
+        {
+          "id": "pages",
+          "kind": "text",
+          "label": "Pages or article number"
+        },
+        {
+          "id": "site",
+          "kind": "text",
+          "label": "Site name"
+        },
+        {
+          "id": "link",
+          "kind": "text",
+          "label": "DOI or URL"
         }
+      ],
+      "output": {
+        "label": "Citation review",
+        "description": "检查要求两段输入，按原句行号列双向缺失、候选和未识别；手填入口 #manual 按类型要求作者日期标题及出版信息，按输入同名 id 找字段，#generate 输出条目和两种引文；#refs 编辑后重查列出新增、保留、消失和待确认。"
       },
-      {
-        "id": "date",
-        "kind": "text",
-        "label": "Publication date"
-      },
-      {
-        "id": "title",
-        "kind": "text",
-        "label": "Title"
-      },
-      {
-        "id": "publisher",
-        "kind": "text",
-        "label": "Publisher"
-      },
-      {
-        "id": "edition",
-        "kind": "text",
-        "label": "Edition"
-      },
-      {
-        "id": "journal",
-        "kind": "text",
-        "label": "Journal title"
-      },
-      {
-        "id": "volume",
-        "kind": "text",
-        "label": "Volume"
-      },
-      {
-        "id": "issue",
-        "kind": "text",
-        "label": "Issue"
-      },
-      {
-        "id": "pages",
-        "kind": "text",
-        "label": "Pages or article number"
-      },
-      {
-        "id": "site",
-        "kind": "text",
-        "label": "Site name"
-      },
-      {
-        "id": "link",
-        "kind": "text",
-        "label": "DOI or URL"
-      }
+      "acceptance": [
+        {
+          "id": "missing",
+          "given": {
+            "body": "Lee (2020) describes tree growth.",
+            "refs": "Park, S. (2019). Forests. Hill Press."
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Missing reference"
+            },
+            {
+              "kind": "contains",
+              "value": "Lee (2020)"
+            },
+            {
+              "kind": "contains",
+              "value": "Body line 1"
+            },
+            {
+              "kind": "contains",
+              "value": "Not cited"
+            },
+            {
+              "kind": "contains",
+              "value": "Park"
+            }
+          ]
+        },
+        {
+          "id": "ambiguous",
+          "given": {
+            "body": "Trees grow (Lee, 2020).",
+            "refs": "Lee, J. (2020). Trees. Hill Press.\nLee, S. (2020). Oaks. River Press."
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Ambiguous"
+            },
+            {
+              "kind": "contains",
+              "value": "Oaks"
+            },
+            {
+              "kind": "contains",
+              "value": "Trees"
+            }
+          ]
+        },
+        {
+          "id": "book",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "(Lee, 2020)"
+            },
+            {
+              "kind": "contains",
+              "value": "Lee (2020)"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "#manual"
+            },
+            {
+              "do": "select",
+              "target": "#source",
+              "value": "book"
+            },
+            {
+              "do": "type",
+              "target": "#authors",
+              "text": "Lee, J."
+            },
+            {
+              "do": "type",
+              "target": "#date",
+              "text": "2020"
+            },
+            {
+              "do": "type",
+              "target": "#title",
+              "text": "Trees"
+            },
+            {
+              "do": "type",
+              "target": "#publisher",
+              "text": "Hill Press"
+            },
+            {
+              "do": "click",
+              "target": "#generate"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Lee, J. (2020). Trees. Hill Press."
+            }
+          ]
+        },
+        {
+          "id": "recheck",
+          "given": {
+            "body": "Lee (2020) describes tree growth.",
+            "refs": "Park, S. (2019). Forests. Hill Press."
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Still present: Park (2019)"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Missing reference"
+            },
+            {
+              "do": "type",
+              "target": "#refs",
+              "text": "Park, S. (2019). Forests. Hill Press.\nLee, J. (2020). Trees. Hill Press."
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Disappeared: Lee (2020)"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "匹配与排版全在本机，稿件不上传；免费相邻两次留在当前页面。"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Locally flag unmatched or ambiguous author-year pairs by location in pasted text and references, generate APA 7 entries and parenthetical and narrative citations from manual fields, and compare issues across draft rechecks."
     ],
-    "output": {
-      "label": "Citation review",
-      "description": "检查要求两段输入，按原句行号列双向缺失、候选和未识别；手填入口 #manual 按类型要求作者日期标题及出版信息，按输入同名 id 找字段，#generate 输出条目和两种引文；#refs 编辑后重查列出新增、保留、消失和待确认。"
-    },
-    "acceptance": [
-      {
-        "id": "missing",
-        "given": {
-          "body": "Lee (2020) describes tree growth.",
-          "refs": "Park, S. (2019). Forests. Hill Press."
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Missing reference"
-          },
-          {
-            "kind": "contains",
-            "value": "Lee (2020)"
-          },
-          {
-            "kind": "contains",
-            "value": "Body line 1"
-          },
-          {
-            "kind": "contains",
-            "value": "Not cited"
-          },
-          {
-            "kind": "contains",
-            "value": "Park"
-          }
-        ]
-      },
-      {
-        "id": "ambiguous",
-        "given": {
-          "body": "Trees grow (Lee, 2020).",
-          "refs": "Lee, J. (2020). Trees. Hill Press.\nLee, S. (2020). Oaks. River Press."
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Ambiguous"
-          },
-          {
-            "kind": "contains",
-            "value": "Oaks"
-          },
-          {
-            "kind": "contains",
-            "value": "Trees"
-          }
-        ]
-      },
-      {
-        "id": "book",
-        "given": {},
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "(Lee, 2020)"
-          },
-          {
-            "kind": "contains",
-            "value": "Lee (2020)"
-          }
-        ],
-        "actions": [
-          {
-            "do": "click",
-            "target": "#manual"
-          },
-          {
-            "do": "select",
-            "target": "#source",
-            "value": "book"
-          },
-          {
-            "do": "type",
-            "target": "#authors",
-            "text": "Lee, J."
-          },
-          {
-            "do": "type",
-            "target": "#date",
-            "text": "2020"
-          },
-          {
-            "do": "type",
-            "target": "#title",
-            "text": "Trees"
-          },
-          {
-            "do": "type",
-            "target": "#publisher",
-            "text": "Hill Press"
-          },
-          {
-            "do": "click",
-            "target": "#generate"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "Lee, J. (2020). Trees. Hill Press."
-          }
-        ]
-      },
-      {
-        "id": "recheck",
-        "given": {
-          "body": "Lee (2020) describes tree growth.",
-          "refs": "Park, S. (2019). Forests. Hill Press."
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Still present: Park (2019)"
-          }
-        ],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "Missing reference"
-          },
-          {
-            "do": "type",
-            "target": "#refs",
-            "text": "Park, S. (2019). Forests. Hill Press.\nLee, J. (2020). Trees. Hill Press."
-          },
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "Disappeared: Lee (2020)"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "匹配与排版全在本机，稿件不上传；免费相邻两次留在当前页面。"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Locally flag unmatched or ambiguous author-year pairs by location in pasted text and references, generate APA 7 entries and parenthetical and narrative citations from manual fields, and compare issues across draft rechecks."],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"]},
-  "runtimePrivacy": {"analytics":"session","requiresConsent":true},
+  "runtimePrivacy": {
+    "analytics": "session",
+    "requiresConsent": true
+  },
   "demandSelectionHash": "f82b92297e974443eb939dcb9d6e15affd950083e31854fb409315068851e167",
   "assetPlan": [
-  {
-    "path": "/images/entities/saves.svg",
-    "subject": "Saved rechecks",
-    "purpose": "",
-    "alt": "Saved rechecks",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "saves",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/drafts.svg",
-    "subject": "Drafts per comparison",
-    "purpose": "",
-    "alt": "Drafts per comparison",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "drafts",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/saves.svg",
+      "subject": "Saved rechecks",
+      "purpose": "",
+      "alt": "Saved rechecks",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "saves",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/drafts.svg",
+      "subject": "Drafts per comparison",
+      "purpose": "",
+      "alt": "Drafts per comparison",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "drafts",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#e5edf3;--surface:#ffffff;--surface-alt:#d3e6f1;--text:#102a40;--accent:#124a72;--on-accent:#ffffff;--line:#557085;--radius:8px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif;line-height:1.6}h1,h2,h3,textarea{font-family:'Literata',serif}h1,h2,h3{letter-spacing:-.035em}.ss-tool{background:#124a72;color:white;border-radius:16px}.ss-tool-part{background:transparent}textarea,input,select{background:white;color:#102a40;border:2px solid #557085;border-radius:6px}textarea:hover,input:hover,select:hover{border-color:#102a40}select{appearance:none}input[type=range]{accent-color:#124a72}input[type=range]:hover{accent-color:#102a40}.ss-drop{border:2px dashed #124a72;background:white;color:#102a40}.ss-drop:hover,.ss-drop.is-dragover{background:#d3e6f1}a,summary,.ss-secondary{color:inherit;text-decoration:underline;text-underline-offset:.22em}.ss-secondary{background:transparent;border:none}a:hover,summary:hover,.ss-secondary:hover{background:#102a40;color:white}.ss-primary{background:#ffda54;color:#102a40;border-radius:8px;font-weight:700}.ss-primary:hover{background:#ffca23}button:active,.ss-primary:active{background:#edb700;color:#102a40;transform:translateY(2px)}.ss-secondary:active{background:#071b29;color:white}:focus-visible{outline:3px solid #102a40;outline-offset:3px}.ss-tool :focus-visible{outline-color:#ffda54}:disabled,[aria-disabled=true],.ss-primary[aria-disabled=true]{opacity:.58}:disabled:hover,[aria-disabled=true]:hover{outline:2px solid currentColor}mark{background:#ffda54;color:#102a40}[data-tool-output]{background:white;color:#102a40;border-radius:8px;overflow-wrap:anywhere}td{font-variant-numeric:tabular-nums}@keyframes pair{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}[data-state=success] [data-tool-output]{animation:pair .16s ease-out}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "draft-pairs"
+    "executableCapabilityIds": [
+      "draft-pairs"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Literata:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Literata:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Citations",
-    "links": [
-      {
-        "label": "Citation checker",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Purchases",
-    "links": [
-      {
-        "label": "Cancellation and refunds",
-        "href": "/refunds/"
-      },
-      {
-        "label": "Request a refund",
-        "href": "/refund/"
-      }
-    ]
-  },
-  {
-    "title": "Site data and terms",
-    "links": [
-      {
-        "label": "Privacy policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
+    {
+      "title": "Citations",
+      "links": [
+        {
+          "label": "Citation checker",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Purchases",
+      "links": [
+        {
+          "label": "Cancellation and refunds",
+          "href": "/refunds/"
+        },
+        {
+          "label": "Request a refund",
+          "href": "/refund/"
+        }
+      ]
+    },
+    {
+      "title": "Site data and terms",
+      "links": [
+        {
+          "label": "Privacy policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "An independent site run by its owner, not affiliated with the American Psychological Association.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
     ]
   }
-],
-  "footerNote": "An independent site run by its owner, not affiliated with the American Psychological Association."
 }

@@ -1,9 +1,10 @@
 'use client'
 import {useState} from 'react'
-import {Sections} from './Sections'
+import {Section} from '../Layout'
+import {Sections,prose} from './Sections'
 import {SiteHeader,SiteFooter} from '../site/SiteChrome'
 import type {NativeRouteProps} from './registry'
-export default function ContactPage(props:NativeRouteProps){return <><SiteHeader {...props}/><main id="main"><div className="shell"><h1>{props.content.h1}</h1><p>{props.content.heroText}</p><ContactForm/></div><Sections {...props}/></main><SiteFooter {...props}/></>}
+export default function ContactPage(props:NativeRouteProps){return <><SiteHeader {...props}/><main id="main"><Section level={1} title={props.content.h1}><p>{prose(props.content.heroText)}</p><ContactForm/></Section><Sections {...props}/></main><SiteFooter {...props}/></>}
 function ContactForm(){
  const [email,E]=useState(''),[message,M]=useState(''),[status,S]=useState('')
  const busy=status==='Sending…'
