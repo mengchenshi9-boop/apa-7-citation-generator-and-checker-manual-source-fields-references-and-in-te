@@ -1,0 +1,28 @@
+{
+  "title": "Contact | Citation Checks and Billing",
+  "description": "Report a citation mismatch or ask about a purchase, privacy or account deletion.",
+  "h1": "Contact",
+  "heroText": "Use this form to write to the site owner. Leave out private drafts, passwords and payment details.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "results",
+      "title": "Citation issues and suggestions",
+      "body": "For a wrong match, include a fictional sentence and reference that reproduce it, the result you saw and what you expected. For a missing feature, describe the task you could not finish."
+    },
+    {
+      "id": "account",
+      "title": "Account and billing questions",
+      "body": "Include your account email and the record you want reviewed or deleted. For a charge, add the plan and order number from your receipt."
+    },
+    {
+      "id": "scope",
+      "title": "Help with a paper",
+      "body": "The owner cannot proofread your paper, recover erased local drafts or certify that your references meet course rules."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage"
+  }
+}
