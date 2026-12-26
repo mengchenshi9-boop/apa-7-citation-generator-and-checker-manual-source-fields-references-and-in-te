@@ -1,0 +1,16 @@
+{
+  "name": "APA 7 Citation Generator And Checker. Manual Source Fields, References And In-Te",
+  "short_name": "APA 7 Citation Generator",
+  "description": "Check pasted citations against your reference list, create missing entries from source details and review changes locally.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#e5edf3",
+  "theme_color": "#e5edf3",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
