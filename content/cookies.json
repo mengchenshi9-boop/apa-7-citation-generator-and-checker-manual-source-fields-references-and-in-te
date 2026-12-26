@@ -1,0 +1,45 @@
+{
+  "title": "Cookies and Site Data for Citation Checks",
+  "description": "Find cookies in your browser, save citation edits before clearing site data and ask about an unfamiliar entry without sharing its contents.",
+  "h1": "Cookies and site data",
+  "heroText": "The [APA 7 citation checker](/) compares your pasted text with your reference list in your browser. A cookie is a small piece of data a browser stores for a site. Seeing a cookie listed doesn’t tell you whether the browser saved your draft.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "manage-data",
+      "title": "Manage this site’s data",
+      "body": "If you use a shared computer, check the browser profile you used for your paper.",
+      "steps": [
+        {
+          "title": "Keep your edits",
+          "body": "Copy any changes you want to keep, such as a corrected parenthetical citation, into your document and save it."
+        },
+        {
+          "title": "Find this site",
+          "body": "Open the browser’s privacy settings and look for cookies or site data. Search for the address shown in this tab."
+        },
+        {
+          "title": "Choose what to clear",
+          "body": "Select only this site if you want to leave other sites alone. Clearing cookies may sign you out."
+        }
+      ]
+    },
+    {
+      "id": "cookie-questions",
+      "title": "Ask about a cookie",
+      "body": "Use the [contact form](/contact/) to send the cookie name, browser name and page where you noticed it. Leave out the cookie’s value, which may contain private information.",
+      "items": [
+        {
+          "title": "Other personal data",
+          "body": "For questions about information beyond your browser, see the [privacy policy](/privacy/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookies and site data",
+    "url": "https://site.example/cookies/"
+  }
+}

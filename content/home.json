@@ -1,0 +1,107 @@
+{
+  "title": "Free APA 7 Citation Generator and Checker",
+  "description": "Use the free APA 7 citation generator and checker to find missing references, generate entries from source details and compare your last two checks.",
+  "h1": "APA 7 Citation Generator and Checker",
+  "heroText": "Check in-text citations against your reference list in your browser. Generate and copy entries, then compare your last two checks on this page for free without signing in.",
+  "ctas": [
+    {
+      "label": "Check matches",
+      "href": "/#tool",
+      "primary": true
+    },
+    {
+      "label": "Try a practice draft",
+      "href": "/#example",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Prepare your draft",
+      "body": "Paste your paragraphs under Body text and put each reference on a separate line under Reference list. For a longer revision history on this device, see [draft tracking plans](/pricing/)."
+    },
+    {
+      "id": "example",
+      "title": "One missing book",
+      "body": "Try this fictional example to see how a correction changes the result without editing your own paper.",
+      "steps": [
+        {
+          "title": "Start with a mismatch",
+          "body": "Use “Lee (2020) describes tree growth.” as the body and “Park, S. (2019). Forests. Hill Press.” as the list. Look for Lee under missing references and Park among entries not seen in the text."
+        },
+        {
+          "title": "Generate the book entry",
+          "body": "For manual entry, use surname Lee, initial J., publication year 2020, title Trees and publisher Hill Press. Compare the result with the [Purdue OWL book format](https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/reference_list_books.html): Lee, J. (2020). *Trees*. Hill Press."
+        },
+        {
+          "title": "Choose the citation form",
+          "body": "Keep the narrative citation Lee (2020) when Lee is the subject. If you move the credit to the end, use the parenthetical citation (Lee, 2020). See [Purdue OWL on author and date](https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/in_text_citations_the_basics.html)."
+        },
+        {
+          "title": "Recheck the amended list",
+          "body": "Append the new entry without replacing Park. The Lee flag should disappear while Park remains for review."
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "title": "How matches work",
+      "body": "The checker looks for an author and year in both directions, from each sentence to the list and from each entry back to the text.",
+      "items": [
+        {
+          "title": "Two authors",
+          "body": "Both surnames matter in their original order. The checker treats “and” in a sentence and “&” in parentheses alike while keeping accents distinct."
+        },
+        {
+          "title": "Ambiguous matches",
+          "body": "Several entries may fit the same shortened name and date. Compare the highlighted sentence with the candidate titles and author lists before choosing a source."
+        },
+        {
+          "title": "Same author, same year",
+          "body": "A year suffix distinguishes works such as 2020a and 2020b. Keep the letter consistent at both locations, as explained in [Purdue OWL’s author guide](https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/in_text_citations_author_authors.html)."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Before you delete anything",
+      "body": "A match cannot establish that a source exists or supports your claim. Check the original work and your course requirements before submitting.",
+      "items": [
+        {
+          "title": "Partial drafts",
+          "body": "Uncited references may belong to a chapter you left out. Search the complete paper before removing an entry from your bibliography."
+        },
+        {
+          "title": "No citations detected",
+          "body": "An empty result is inconclusive. Check for broken lines and unfamiliar group abbreviations, then compare the pasted text with your document."
+        },
+        {
+          "title": "Source details",
+          "body": "For a journal article, copy the volume, issue and page range or article number from the publication. The generator does not fetch missing details from a DOI."
+        },
+        {
+          "title": "Formatting",
+          "body": "Pasting can strip italics. Inspect titles in your final document and check direct quotations for page numbers."
+        }
+      ]
+    },
+    {
+      "id": "recheck",
+      "title": "Ready for another pass?",
+      "body": "[Check matches in my draft](/#tool)"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "APA 7 Citation Generator And Checker. Manual Source Fields, References And In-Te",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web browser",
+    "offers": {
+      "@type": "Offer",
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "title": "APA 7 Citation Checker Pricing | Draft Tracking",
+  "description": "Compare free checks, a short pass and recurring plans for following citation issues across drafts on this device.",
+  "h1": "APA 7 Citation Checker Pricing",
+  "heroText": "Choose a plan by how often you return to a paper after revisions.",
+  "ctas": [
+    {
+      "label": "Check my draft",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Draft tracking plans",
+      "body": "PayPal · USD · Checkout shows any tax.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Check, generate and copy citations without an account."
+        },
+        {
+          "title": "3-Day Pass",
+          "body": "Spot issues that returned during your final edits. $6 once for 3 days. No renewal."
+        },
+        {
+          "title": "Draft Tracker",
+          "body": "Recommended for weekly revisions. Trace an issue to the draft where it first appeared. $8 a month, renews monthly."
+        },
+        {
+          "title": "Draft Tracker (yearly)",
+          "body": "Follow revisions across semesters. $6.67 a month on average. Save 17%. Billed $80 yearly, renews annually."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Compare revision history",
+      "body": "Paid history stays on this device; clearing browser data can erase it.",
+      "table": {
+        "caption": "Saving and comparing drafts",
+        "columns": [
+          "Limit",
+          "Free",
+          "3-Day Pass",
+          "Draft Tracker (both billing periods)"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Saved rechecks",
+              "None",
+              "6 per pass",
+              "30 per month"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "saves",
+            "observedAt": "2026-12-26"
+          },
+          {
+            "cells": [
+              "Drafts per comparison",
+              "Last 2 on this page",
+              "6",
+              "30"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "drafts",
+            "observedAt": "2026-12-26"
+          }
+        ],
+        "lastCheckedAt": "2026-12-26"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "After payment, the [checker](/) shows your remaining saves and reset or expiry date."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What counts as a save?",
+      "answer": "Only a successful local save counts. Failed saves and duplicate requests cost nothing."
+    },
+    {
+      "question": "What if I run out?",
+      "answer": "You can still recheck and read existing history until expiry. Subscription saves reset on the monthly anniversary of payment or the last day of a shorter month. Unused saves do not roll over."
+    },
+    {
+      "question": "Can I cancel or request a refund?",
+      "answer": "Cancel anytime to stop the next renewal. If paid access was not delivered, use your order number to request a refund through [Cancellation and refunds](/refunds/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Citation checker",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What counts as a save?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only a successful local save counts. Failed saves and duplicate requests cost nothing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I run out?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can still recheck and read existing history until expiry. Subscription saves reset on the monthly anniversary of payment or the last day of a shorter month. Unused saves do not roll over."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel or request a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancel anytime to stop the next renewal. If paid access was not delivered, use your order number to request a refund through Cancellation and refunds."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

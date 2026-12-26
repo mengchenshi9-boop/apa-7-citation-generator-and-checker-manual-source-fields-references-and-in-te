@@ -1,0 +1,47 @@
+{
+  "title": "Privacy Policy | Drafts and Account Data",
+  "description": "Where citation checks run, how long saved revisions last and how to request access or deletion.",
+  "h1": "Privacy policy",
+  "heroText": "Your browser processes pasted passages, references and source details locally for the check you request. Unsaved work stays only in the current session.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "saved",
+      "title": "Saved draft history",
+      "body": "Saved checks stay in this browser until the paid period ends unless you delete them sooner or renew. If the browser is closed at expiry, cleanup runs when you next open the tool."
+    },
+    {
+      "id": "records",
+      "title": "Account and payment records",
+      "body": "The sign-in provider processes your email for login, purchases, receipts and notices. The site keeps it while your account is open and deletes it on request after closure.",
+      "items": [
+        {
+          "title": "Save allowance",
+          "body": "The site records plan access, random operation identifiers and counts to prevent duplicate deductions. Signing in elsewhere restores access but does not transfer your drafts."
+        },
+        {
+          "title": "Checkout",
+          "body": "PayPal holds your payment details to process the charge. The site verifies order status without storing your payment credentials."
+        },
+        {
+          "title": "Messages",
+          "body": "The site stores messages sent through the contact form for the owner to review."
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "Your choices",
+      "body": "[Contact the owner](/contact/) to request access, correction or deletion of your records. See [cookie settings](/cookies/) for browser controls."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

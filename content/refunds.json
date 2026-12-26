@@ -1,0 +1,42 @@
+{
+  "title": "Cancellation and Refunds | Draft Tracking",
+  "description": "Stop a subscription renewal or request a refund for undelivered draft tracking access.",
+  "h1": "Cancellation and refunds",
+  "heroText": "Use the account you paid with so your request matches the right order.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cancel",
+      "title": "Stop the next renewal",
+      "body": "Cancel Draft Tracker here before your next billing date and keep the confirmation. Access continues through the paid period, then returns to [free checking](/)."
+    },
+    {
+      "id": "order",
+      "title": "Request an order review",
+      "body": "If you paid but never received access, provide your order number and describe what happened after checkout. Approved refunds go back to the original payment method and end the associated access."
+    },
+    {
+      "id": "help",
+      "title": "Unsure which charge?",
+      "body": "Compare your receipt with [plan prices](/pricing/) or [ask about a payment](/contact/). See the [refund policy](/refund/) for timing."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Citation checker",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cancellation and refunds",
+        "item": "https://site.example/refunds/"
+      }
+    ]
+  }
+}
